@@ -12,6 +12,8 @@ from qdrant import QdrantStore
 from groq_client import GroqAPI
 from loader import load_urls
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 @app.route('/')
